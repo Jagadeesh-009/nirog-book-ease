@@ -1,0 +1,115 @@
+import { Doctor } from '@/types';
+
+export const doctors: Doctor[] = [
+  {
+    id: '1',
+    name: 'Dr. Sarah Johnson',
+    specialization: 'Cardiologist',
+    profileImage: 'https://images.unsplash.com/photo-1559839734-2b71ea197ec2?w=400&h=400&fit=crop&crop=face',
+    availability: 'available',
+    experience: 12,
+    rating: 4.8,
+    about: 'Dr. Sarah Johnson is a board-certified cardiologist with over 12 years of experience in treating heart conditions.',
+    education: ['MD from Harvard Medical School', 'Residency at Mayo Clinic'],
+    languages: ['English', 'Spanish'],
+    consultationFee: 200,
+    availableSlots: [
+      { id: '1a', date: '2024-08-03', time: '09:00', available: true },
+      { id: '1b', date: '2024-08-03', time: '10:30', available: true },
+      { id: '1c', date: '2024-08-03', time: '14:00', available: true },
+      { id: '1d', date: '2024-08-04', time: '09:00', available: true },
+      { id: '1e', date: '2024-08-04', time: '11:00', available: true },
+    ]
+  },
+  {
+    id: '2',
+    name: 'Dr. Michael Chen',
+    specialization: 'Dermatologist',
+    profileImage: 'https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?w=400&h=400&fit=crop&crop=face',
+    availability: 'available',
+    experience: 8,
+    rating: 4.9,
+    about: 'Dr. Michael Chen specializes in general dermatology and cosmetic procedures with a focus on skin health.',
+    education: ['MD from Stanford University', 'Dermatology Residency at UCSF'],
+    languages: ['English', 'Mandarin'],
+    consultationFee: 180,
+    availableSlots: [
+      { id: '2a', date: '2024-08-03', time: '11:00', available: true },
+      { id: '2b', date: '2024-08-03', time: '15:30', available: true },
+      { id: '2c', date: '2024-08-04', time: '10:00', available: true },
+      { id: '2d', date: '2024-08-05', time: '09:30', available: true },
+    ]
+  },
+  {
+    id: '3',
+    name: 'Dr. Emily Rodriguez',
+    specialization: 'Pediatrician',
+    profileImage: 'https://images.unsplash.com/photo-1594824092066-594534991dd8?w=400&h=400&fit=crop&crop=face',
+    availability: 'busy',
+    experience: 15,
+    rating: 4.7,
+    about: 'Dr. Emily Rodriguez is a dedicated pediatrician committed to providing comprehensive care for children.',
+    education: ['MD from Johns Hopkins', 'Pediatric Residency at Children\'s Hospital'],
+    languages: ['English', 'Spanish', 'Portuguese'],
+    consultationFee: 160,
+    availableSlots: [
+      { id: '3a', date: '2024-08-06', time: '09:00', available: true },
+      { id: '3b', date: '2024-08-06', time: '14:00', available: true },
+    ]
+  },
+  {
+    id: '4',
+    name: 'Dr. James Wilson',
+    specialization: 'Orthopedist',
+    profileImage: 'https://images.unsplash.com/photo-1582750433449-648ed127bb54?w=400&h=400&fit=crop&crop=face',
+    availability: 'available',
+    experience: 20,
+    rating: 4.6,
+    about: 'Dr. James Wilson is an experienced orthopedic surgeon specializing in sports medicine and joint replacement.',
+    education: ['MD from University of Pennsylvania', 'Orthopedic Surgery Residency at Hospital for Special Surgery'],
+    languages: ['English'],
+    consultationFee: 250,
+    availableSlots: [
+      { id: '4a', date: '2024-08-03', time: '08:00', available: true },
+      { id: '4b', date: '2024-08-03', time: '13:30', available: true },
+      { id: '4c', date: '2024-08-04', time: '08:00', available: true },
+      { id: '4d', date: '2024-08-04', time: '16:00', available: true },
+      { id: '4e', date: '2024-08-05', time: '10:00', available: true },
+    ]
+  },
+  {
+    id: '5',
+    name: 'Dr. Lisa Thompson',
+    specialization: 'Neurologist',
+    profileImage: 'https://images.unsplash.com/photo-1609969524768-2ed4cd5a8a7c?w=400&h=400&fit=crop&crop=face',
+    availability: 'on-leave',
+    experience: 10,
+    rating: 4.8,
+    about: 'Dr. Lisa Thompson is a neurologist with expertise in treating neurological disorders and brain health.',
+    education: ['MD from Yale University', 'Neurology Residency at Cleveland Clinic'],
+    languages: ['English', 'French'],
+    consultationFee: 220,
+    availableSlots: []
+  },
+  {
+    id: '6',
+    name: 'Dr. Robert Kumar',
+    specialization: 'General Physician',
+    profileImage: 'https://images.unsplash.com/photo-1622253692010-333f2da6031d?w=400&h=400&fit=crop&crop=face',
+    availability: 'available',
+    experience: 7,
+    rating: 4.5,
+    about: 'Dr. Robert Kumar provides comprehensive primary care services with a focus on preventive medicine.',
+    education: ['MD from University of Chicago', 'Family Medicine Residency at Northwestern'],
+    languages: ['English', 'Hindi', 'Urdu'],
+    consultationFee: 120,
+    availableSlots: [
+      { id: '6a', date: '2024-08-03', time: '09:30', available: true },
+      { id: '6b', date: '2024-08-03', time: '11:30', available: true },
+      { id: '6c', date: '2024-08-03', time: '16:00', available: true },
+      { id: '6d', date: '2024-08-04', time: '09:30', available: true },
+      { id: '6e', date: '2024-08-04', time: '13:00', available: true },
+      { id: '6f', date: '2024-08-05', time: '11:00', available: true },
+    ]
+  }
+];
